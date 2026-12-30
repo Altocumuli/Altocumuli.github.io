@@ -29,3 +29,5 @@ One token activates six of 384 experts. In two batches of 8,192 tokens on two GP
 Moving row-wise MXFP8 quantization ahead of AllGather reduced the logical dispatch payload by 48.21%. With RCCL AllGather and AITER ReduceScatter, median Layer 0 latency fell by 8.39% and 8.81% for two inputs at 4,096 tokens per rank. The BF16 baseline already overlapped shared-expert execution with dispatch.
 
 The measurements cover a single DeepSeek V4.1 Flash prefill layer on two MI355X GPUs. The four-, eight-, and sixteen-rank examples replay recorded routing decisions.
+
+[Part 2 · After AllGather: Who Is Waiting in MoE Combine?](/posts/after-all-gather/)
